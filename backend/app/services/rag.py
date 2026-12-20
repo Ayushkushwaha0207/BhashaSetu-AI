@@ -39,6 +39,18 @@ STOPWORDS: frozenset[str] = frozenset(
         "for",
         "what",
         "explain",
+        "define",
+        "analysis",
+        "description",
+        "introduction",
+        "summary",
+        "overview",
+        "example",
+        "question",
+        "answer",
+        "chapter",
+        "topic",
+        "concept",
         "kya",
         "hai",
         "ka",
@@ -711,10 +723,17 @@ class ChapterRAGStore:
             # Local hash vectors dilute cosine similarity ~1/sqrt(N) on long chunks;
             # weight exact lexical STEM coverage higher when operating in fallback mode.
             blended_sim = 0.45 * top_dense_sim + 0.55 * bm25_coverage
+            top_similarity = round(max(top_dense_sim, blended_sim), 4)
         else:
-            blended_sim = 0.65 * top_dense_sim + 0.35 * bm25_coverage
-
-        top_similarity = round(max(top_dense_sim, blended_sim), 4)
+            # EmbeddingGemma 2 exhibits an isotropic cosine baseline (~0.53-0.66 for
+            # unrelated prose vs ~0.72-0.83 for in-syllabus STEM/Hindi queries).
+            # Rescale [0.40, 0.90] -> [0.0, 1.0] so out-of-syllabus queries stay
+            # <=0.53 and Hindi/English in-syllabus queries stay >=0.64.
+            calibrated_dense = max(
+                0.0, min(1.0, (top_dense_sim - 0.40) / 0.50)
+            )
+            blended_sim = 0.65 * calibrated_dense + 0.35 * bm25_coverage
+            top_similarity = round(max(calibrated_dense, blended_sim), 4)
         eff_threshold = (
             threshold if threshold is not None else self.confidence_threshold
         )

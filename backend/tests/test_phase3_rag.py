@@ -93,6 +93,12 @@ def test_stem_tokenizer_preserves_math_code_and_devanagari() -> None:
     stopword_only = tokenize_stem("what is the")
     assert len(stopword_only) > 0
 
+    oos_tokens = tokenize_stem("Shakespeare Macbeth sonnet analysis")
+    assert "shakespeare" in oos_tokens
+    assert "macbeth" in oos_tokens
+    assert "sonnet" in oos_tokens
+    assert "analysis" not in oos_tokens
+
 
 def test_index_and_retrieve_exact_stem_formula_and_citations(tmp_path: Path) -> None:
     chapter = _sample_ingested_chapter("cs-phy-test2")

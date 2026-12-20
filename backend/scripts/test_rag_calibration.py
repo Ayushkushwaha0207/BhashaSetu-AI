@@ -48,8 +48,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--threshold",
         type=float,
-        default=0.58,
-        help="Confidence threshold below which lowConfidence=True triggers (default: 0.58).",
+        default=0.59,
+        help="Confidence threshold below which lowConfidence=True triggers (default: 0.59).",
     )
     parser.add_argument(
         "--queries",

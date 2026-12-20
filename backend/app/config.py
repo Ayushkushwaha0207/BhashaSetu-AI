@@ -27,7 +27,7 @@ class Settings(BaseSettings):
 
     SARVAM_API_KEY: str = ""
     ALLOWED_ORIGINS: str = "http://localhost:3000,http://127.0.0.1:3000"
-    CONFIDENCE_THRESHOLD: float = 0.58
+    CONFIDENCE_THRESHOLD: float = 0.59
     MAX_PDF_MB: int = 10
     MAX_AUDIO_MB: int = 5
     ENVIRONMENT: Literal["development", "production"] = "development"
