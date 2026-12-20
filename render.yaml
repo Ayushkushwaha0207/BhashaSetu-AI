@@ -12,7 +12,7 @@ services:
       - key: LOG_LEVEL
         value: INFO
       - key: CONFIDENCE_THRESHOLD
-        value: "0.58"
+        value: "0.59"
       - key: MAX_PDF_MB
         value: "10"
       - key: MAX_AUDIO_MB
