@@ -1,0 +1,230 @@
+{
+  "chapterId": "nptel-cs-recursion-intermediate",
+  "title": "NPTEL CS: Recursion & Call Stack",
+  "subject": "CS",
+  "readingLevel": "intermediate",
+  "lockedGlossary": [
+    {
+      "term": "recursion",
+      "hindiCue": "पुनरावृत्ति",
+      "page": 1
+    },
+    {
+      "term": "linear recursion",
+      "hindiCue": "रैखिक पुनरावृत्ति",
+      "page": 1
+    },
+    {
+      "term": "base case",
+      "hindiCue": "आधार स्थिति",
+      "page": 1
+    },
+    {
+      "term": "stack overflow",
+      "hindiCue": "स्टैक ओवरफ्लो",
+      "page": 1
+    },
+    {
+      "term": "recursive call",
+      "hindiCue": "पुनरावर्ती कॉल",
+      "page": 2
+    },
+    {
+      "term": "subproblem",
+      "hindiCue": "उपसमस्या",
+      "page": 3
+    },
+    {
+      "term": "inductive case",
+      "hindiCue": "आगमनात्मक स्थिति",
+      "page": 4
+    },
+    {
+      "term": "call stack",
+      "hindiCue": "कॉल स्टैक",
+      "page": 7
+    },
+    {
+      "term": "execution trace",
+      "hindiCue": "निष्पादन ट्रेस",
+      "page": 7
+    },
+    {
+      "term": "return address",
+      "hindiCue": "रिटर्न एड्रेस",
+      "page": 8
+    },
+    {
+      "term": "recursive function",
+      "hindiCue": "पुनरावर्ती फलन",
+      "page": 2
+    },
+    {
+      "term": "sequential search",
+      "hindiCue": "क्रमिक खोज",
+      "page": 3
+    },
+    {
+      "term": "array traversal",
+      "hindiCue": "ऐरे ट्रैवर्सल",
+      "page": 4
+    },
+    {
+      "term": "function termination",
+      "hindiCue": "फलन समाप्ति",
+      "page": 6
+    },
+    {
+      "term": "problem decomposition",
+      "hindiCue": "समस्या विघटन",
+      "page": 2
+    }
+  ],
+  "summaryBlocks": [
+    {
+      "heading": "Recursion और Linear Recursion की अवधारणा",
+      "codeMixedBody": "इस अध्याय में recursion को एक ऐसी प्रक्रिया के रूप में समझाया गया है जहाँ एक function खुद को call करता है। linear recursion में, एक function प्रति recursion step केवल एक बार खुद को call करता है, जिससे recursive calls की एक सीधी रेखा या tunnel जैसी संरचना बनती है। यह tree recursion से भिन्न है। Relevant Knowledge के अनुसार, base case वह स्थिति है जो recursion को रोकती है, अन्यथा stack overflow की समस्या उत्पन्न हो सकती है।",
+      "sourceCitation": {
+        "section": "Relevant Knowledge",
+        "page": 1
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "Sequential Search के लिए Recursive Function",
+      "codeMixedBody": "Answering the Question में बताया गया है कि array में key खोजने के लिए एक recursive function search लिखा जा सकता है। यह function base case (n == 0) और inductive case (first element check और subproblem solve) का उपयोग करता है। Code Section में C implementation दिया गया है:\n```c\nint search(int a[], int n, int key) {\n    if (n == 0)\n        return -1;\n    if (a[0] == key)\n        return 1;\n    else\n        return search(a+1, n-1, key);\n}\n```",
+      "sourceCitation": {
+        "section": "Answering the Question",
+        "page": 3
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "Execution Trace और Call Stack",
+      "codeMixedBody": "Conclusion में execution trace का विवरण दिया गया है। जब search(a, 5, 3) को call किया जाता है, तो call stack में प्रत्येक function का return address सुरक्षित रहता है। Chain of Thought Analysis में step-by-step दिखाया गया है कि कैसे search(a+5, 0, 3) base case तक पहुँचकर -1 return करता है, और अंततः function termination होती है।",
+      "sourceCitation": {
+        "section": "Chain of Thought (CoT) Analysis",
+        "page": 9
+      },
+      "lowConfidence": false
+    }
+  ],
+  "workedExamples": [
+    {
+      "problem": "यदि array a में elements {31, 4, 10, 35, 59} हैं और key 3 है, तो search(a, 5, 3) का अंतिम परिणाम क्या होगा?",
+      "steps": [
+        "Initial call: search(a, 5, 3) में n=5 है, a[0]=31 जो key 3 के बराबर नहीं है।",
+        "Recursive call: search(a+1, 4, 3) execute होता है।",
+        "इसी प्रकार search(a+2, 3, 3), search(a+3, 2, 3), और search(a+4, 1, 3) call होते हैं।",
+        "अंत में search(a+5, 0, 3) call होता है जहाँ n==0 base case है।",
+        "Base case से -1 return होता है और execution trace unwind होकर -1 final value देता है।"
+      ],
+      "finalAnswer": "-1",
+      "sourceCitation": {
+        "section": "Chain of Thought (CoT) Analysis",
+        "page": 9
+      }
+    },
+    {
+      "problem": "linear recursion में problem decomposition कैसे कार्य करता है?",
+      "steps": [
+        "Problem decomposition का अर्थ है जटिल समस्या को छोटे subproblem में तोड़ना।",
+        "Inductive case में, यदि first element key नहीं है, तो array के शेष भाग (n-1 size) के लिए search function को call किया जाता है।",
+        "यह recursive call एक छोटे instance पर काम करती है, जो base case की ओर बढ़ती है।",
+        "इस प्रकार मूल समस्या का समाधान छोटे subproblems के समाधान पर निर्भर करता है।"
+      ],
+      "finalAnswer": "Subproblem को n-1 size में घटाकर solve किया जाता है जब तक base case न आ जाए।",
+      "sourceCitation": {
+        "section": "Answer to the Question",
+        "page": 4
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Recursion में base case का मुख्य उद्देश्य क्या है?",
+      "bloomLevel": "Remember",
+      "options": [
+        "Function की speed बढ़ाना",
+        "Recursion को अनंत रूप से चलने से रोकना",
+        "Memory usage कम करना",
+        "Loop का उपयोग करना"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "Base case वह स्थिति है जो recursion को रोकती है। बिना base case के recursion अनवरत चलता रहता है, जिससे stack overflow की त्रुटि आ सकती है। यह Relevant Knowledge में स्पष्ट रूप से बताया गया है।"
+    },
+    {
+      "question": "Linear recursion में एक function प्रति step कितनी बार खुद को call करता है?",
+      "bloomLevel": "Understand",
+      "options": [
+        "दो बार",
+        "एक बार",
+        "शून्य बार",
+        "जितनी बार array में elements हों"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "Analysis के अनुसार, linear recursion में एक function प्रति recursion step केवल एक बार खुद को call करता है, जिससे recursive calls की एक सीधी रेखा बनती है।"
+    },
+    {
+      "question": "यदि search function में subproblem का size n-1 के बजाय n ही रखा जाए, तो क्या होगा?",
+      "bloomLevel": "Apply",
+      "options": [
+        "Function termination तुरंत हो जाएगी",
+        "Stack overflow की संभावना बढ़ जाएगी",
+        "Code अधिक efficient बनेगा",
+        "Base case की आवश्यकता समाप्त हो जाएगी"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "Conclusion में स्पष्ट किया गया है कि subproblem का आकार छोटा होना आवश्यक है। यदि समस्या का आकार बराबर या बड़ा रहे, तो program termination नहीं होगी और stack overflow की समस्या उत्पन्न हो सकती है।"
+    },
+    {
+      "question": "Execution trace में return address का क्या महत्व है?",
+      "bloomLevel": "Understand",
+      "options": [
+        "यह memory allocate करता है",
+        "यह बताता है कि function return होने के बाद किस बिंदु से execution फिर शुरू होगी",
+        "यह key value store करता है",
+        "यह array traversal को नियंत्रित करता है"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "Chain of Thought Analysis में table में return address का उल्लेख है, जो call stack में प्रत्येक function call की वापसी की स्थिति को दर्शाता है।"
+    },
+    {
+      "question": "Sequential search को recursive रूप में implement करने के लिए कौन सा algorithm उपयुक्त है?",
+      "bloomLevel": "Apply",
+      "options": [
+        "Binary search",
+        "Sequential search",
+        "Depth-first search",
+        "Quicksort"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "Title Section में स्पष्ट रूप से sequential search का उल्लेख है, जहाँ array a[0..n-1] में key खोजने के लिए recursive function search लिखा जाना है।"
+    },
+    {
+      "question": "Recursive function की परिभाषा क्या है?",
+      "bloomLevel": "Remember",
+      "options": [
+        "वह function जो खुद को call नहीं करता",
+        "वह function जो खुद को call करता है",
+        "वह function जो केवल loops का उपयोग करता है",
+        "वह function जो array traversal नहीं करता"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "Answer to the Question में पहली पंक्ति में यह बताया गया है कि जो functions खुद के संदर्भ में परिभाषित होते हैं, वे recursive functions कहलाते हैं।"
+    }
+  ],
+  "literalComparison": {
+    "englishOriginal": "A function that calls itself is called a recursive function.",
+    "literalHindiBad": "एक function जो खुद को call करता है, recursive function कहलाता है।",
+    "bhashaSetuCodeMixed": "एक function जो खुद को call करता है, उसे recursive function कहा जाता है। इस प्रक्रिया में function decomposition और subproblem का उपयोग किया जाता है।"
+  },
+  "audioMeta": {
+    "codec": "opus",
+    "sampleRate": 16000,
+    "durationSec": 58,
+    "audioUrl": "/api/chapters/nptel-cs-recursion-intermediate/audio.opus",
+    "sizeBytes": 514752
+  },
+  "totalBundleBytes": 525666
+}

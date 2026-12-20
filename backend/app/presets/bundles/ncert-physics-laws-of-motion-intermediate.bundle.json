@@ -1,0 +1,252 @@
+{
+  "chapterId": "ncert-physics-laws-of-motion-intermediate",
+  "title": "NCERT Physics: Laws of Motion",
+  "subject": "Physics",
+  "readingLevel": "intermediate",
+  "lockedGlossary": [
+    {
+      "term": "inertia",
+      "hindiCue": "जड़त्व",
+      "page": 3
+    },
+    {
+      "term": "acceleration",
+      "hindiCue": "त्वरण",
+      "page": 3
+    },
+    {
+      "term": "net external force",
+      "hindiCue": "शुद्ध बाह्य बल",
+      "page": 3
+    },
+    {
+      "term": "uniform velocity",
+      "hindiCue": "समान वेग",
+      "page": 4
+    },
+    {
+      "term": "frictional force",
+      "hindiCue": "घर्षण बल",
+      "page": 4
+    },
+    {
+      "term": "momentum",
+      "hindiCue": "संवेग",
+      "page": 5
+    },
+    {
+      "term": "impulse",
+      "hindiCue": "आवेग",
+      "page": 9
+    },
+    {
+      "term": "equilibrium",
+      "hindiCue": "संतुलन",
+      "page": 10
+    },
+    {
+      "term": "translational equilibrium",
+      "hindiCue": "स्थानांतरणीय संतुलन",
+      "page": 10
+    },
+    {
+      "term": "rotational equilibrium",
+      "hindiCue": "घूर्णी संतुलन",
+      "page": 10
+    },
+    {
+      "term": "torque",
+      "hindiCue": "बल आघूर्ण",
+      "page": 10
+    },
+    {
+      "term": "free-body diagram",
+      "hindiCue": "मुक्त-पिंड आरेख",
+      "page": 10
+    },
+    {
+      "term": "static friction",
+      "hindiCue": "स्थैतिक घर्षण",
+      "page": 12
+    },
+    {
+      "term": "kinetic friction",
+      "hindiCue": "गतिक घर्षण",
+      "page": 12
+    },
+    {
+      "term": "normal reaction",
+      "hindiCue": "अभिलंब प्रतिक्रिया",
+      "page": 15
+    },
+    {
+      "term": "centripetal force",
+      "hindiCue": "अभिकेंद्रीय बल",
+      "page": 15
+    }
+  ],
+  "summaryBlocks": [
+    {
+      "heading": "न्यूटन का प्रथम नियम और जड़त्व",
+      "codeMixedBody": "न्यूटन के प्रथम नियम के अनुसार, यदि किसी वस्तु पर net external force शून्य है, तो उसका acceleration शून्य होता है। इस अवस्था में वस्तु या तो विश्राम में रहती है या uniform velocity से गति करती है। यह नियम वस्तु की inertia को दर्शाता है।",
+      "sourceCitation": {
+        "section": "4.4 NEWTON'S FIRST LAW OF MOTION",
+        "page": 3
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "कार की गति और घर्षण बल",
+      "codeMixedBody": "एक कार के सुचारु रूप से चलने पर उस पर net external force शून्य होता है। कार को गति देने में frictional force की भूमिका होती है। जब कार uniform velocity से चलती है, तब acceleration शून्य रहता है।",
+      "sourceCitation": {
+        "section": "Conclusion:",
+        "page": 4
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "न्यूटन का तृतीय नियम और बल युग्म",
+      "codeMixedBody": "न्यूटन के तृतीय नियम के अनुसार, बल कभी अकेले नहीं होते। वे हमेशा दो पिंडों के बीच परस्पर क्रिया के रूप में उत्पन्न होते हैं। प्रत्येक action का एक समान और विपरीत reaction होता है।",
+      "sourceCitation": {
+        "section": "4.6 NEWTON'S THIRD LAW OF MOTION",
+        "page": 8
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "कण का संतुलन",
+      "codeMixedBody": "किसी कण के equilibrium के लिए translational equilibrium (शून्य net external force) और rotational equilibrium (शून्य net external torque) दोनों आवश्यक हैं। free-body diagram का उपयोग करके इन बलों का विश्लेषण किया जाता है।",
+      "sourceCitation": {
+        "section": "4.8 EQUILIBRIUM OF A PARTICLE",
+        "page": 10
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "गतिज घर्षण और त्वरण",
+      "codeMixedBody": "जब कोई ब्लॉक गतिमान होता है, तो उस पर kinetic friction कार्य करता है। second law का उपयोग करके हम acceleration और tension ज्ञात कर सकते हैं। यहाँ normal reaction और frictional force का संबंध महत्वपूर्ण है।",
+      "sourceCitation": {
+        "section": "Conclusion:",
+        "page": 13
+      },
+      "lowConfidence": false
+    }
+  ],
+  "workedExamples": [
+    {
+      "problem": "एक 20 kg की trolley 0.04 के kinetic friction coefficient के साथ क्षैतिज सतह पर गति कर रही है। 3 kg के ब्लॉक से जुड़ी डोरी के माध्यम से एक बल T कार्य कर रहा है। trolley का acceleration ज्ञात कीजिए।",
+      "steps": [
+        "free-body diagram खींचें।",
+        "$f_k = \\mu_k N = 0.04 \\times 20 \\times 10 = 8 \\text{ N}$",
+        "$T - f_k = 20a \\Rightarrow T - 8 = 20a$",
+        "block के लिए $30 - T = 3a$",
+        "समीकरणों को हल करें: $a = 22/23 \\approx 0.96 \\text{ m/s}^2$"
+      ],
+      "finalAnswer": "$a = 0.96 \\text{ m/s}^2$",
+      "sourceCitation": {
+        "section": "Conclusion:",
+        "page": 13
+      }
+    },
+    {
+      "problem": "एक 60 N के भार को 50 N के क्षैतिज बल से खींचा जा रहा है। रस्सी का कोण θ है। T2 ज्ञात कीजिए।",
+      "steps": [
+        "equilibrium की स्थिति में भार का विश्लेषण करें।",
+        "$T_2 = 60 \\text{ N}$",
+        "free-body diagram से यह स्पष्ट है कि vertical दिशा में कोई net external force नहीं है।"
+      ],
+      "finalAnswer": "$T_2 = 60 \\text{ N}$",
+      "sourceCitation": {
+        "section": "4.8 EQUILIBRIUM OF A PARTICLE",
+        "page": 10
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "न्यूटन के प्रथम नियम के अनुसार, यदि किसी वस्तु पर net external force शून्य है, तो वह वस्तु क्या करेगी?",
+      "bloomLevel": "Remember",
+      "options": [
+        "हमेशा त्वरित होगी",
+        "uniform velocity से गति करेगी या विश्राम में रहेगी",
+        "केवल rotational motion करेगी",
+        "केवल frictional force के कारण रुकेगी"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "न्यूटन के प्रथम नियम के अनुसार, जब net external force शून्य होता है, तो वस्तु का acceleration शून्य होता है। इसलिए वह या तो विश्राम में रहती है या uniform velocity से गति करती है।"
+    },
+    {
+      "question": "कार को गति देने में कौन सा बल कार्य करता है जब वह smooth road पर चल रही हो?",
+      "bloomLevel": "Understand",
+      "options": [
+        "केवल gravity",
+        "frictional force",
+        "normal reaction",
+        "centripetal force"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "कार को गति देने में frictional force की आवश्यकता होती है। यह external force कार के समग्र acceleration का कारण बनता है।"
+    },
+    {
+      "question": "न्यूटन के तृतीय नियम के अनुसार, बल किसके बीच उत्पन्न होते हैं?",
+      "bloomLevel": "Understand",
+      "options": [
+        "एक ही वस्तु के आंतरिक बलों के बीच",
+        "दो पिंडों के बीच परस्पर क्रिया के रूप में",
+        "केवल गुरुत्वाकर्षण के कारण",
+        "केवल घर्षण के कारण"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "न्यूटन के तृतीय नियम के अनुसार, बल हमेशा दो पिंडों के बीच उत्पन्न होते हैं और वे हमेशा समान और विपरीत दिशा में होते हैं।"
+    },
+    {
+      "question": "यदि किसी वस्तु पर kinetic friction कार्य कर रहा है, तो उसका acceleration किस पर निर्भर करता है?",
+      "bloomLevel": "Apply",
+      "options": [
+        "केवल mass पर",
+        "$f_k = \\mu_k N$ और net external force पर",
+        "केवल velocity पर",
+        "केवल normal reaction पर"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "kinetic friction का मान $f_k = \\mu_k N$ होता है। acceleration ज्ञात करने के लिए second law का उपयोग करना आवश्यक है।"
+    },
+    {
+      "question": "equilibrium के लिए कौन सी दो शर्तें आवश्यक हैं?",
+      "bloomLevel": "Apply",
+      "options": [
+        "केवल translational equilibrium",
+        "translational equilibrium और rotational equilibrium दोनों",
+        "केवल rotational equilibrium",
+        "केवल net external force शून्य"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "किसी भी वस्तु के equilibrium के लिए translational equilibrium (शून्य net external force) और rotational equilibrium (शून्य net external torque) दोनों आवश्यक हैं।"
+    },
+    {
+      "question": "action-reaction pair में कौन सी बात सत्य है?",
+      "bloomLevel": "Remember",
+      "options": [
+        "वे एक ही वस्तु पर कार्य करते हैं",
+        "वे अलग-अलग पिंडों पर कार्य करते हैं",
+        "वे असमान परिमाण के होते हैं",
+        "वे सदैव समान दिशा में होते हैं"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "action-reaction pair में बल सदैव अलग-अलग पिंडों पर कार्य करते हैं और वे समान तथा विपरीत दिशा में होते हैं।"
+    }
+  ],
+  "literalComparison": {
+    "englishOriginal": "The state of rest or uniform linear motion both imply zero acceleration.",
+    "literalHindiBad": "विश्राम या एकसमान रैखिक गति की स्थिति दोनों शून्य त्वरण का संकेत देती हैं।",
+    "bhashaSetuCodeMixed": "विश्राम या uniform linear motion की स्थिति में दोनों ही मामलों में acceleration शून्य होता है।"
+  },
+  "audioMeta": {
+    "codec": "opus",
+    "sampleRate": 16000,
+    "durationSec": 40,
+    "audioUrl": "/api/chapters/ncert-physics-laws-of-motion-intermediate/audio.opus",
+    "sizeBytes": 380093
+  },
+  "totalBundleBytes": 391201
+}

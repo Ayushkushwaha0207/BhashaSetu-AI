@@ -1,0 +1,13 @@
+.venv/
+venv/
+.env
+.env.*
+chroma_store/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+tests/
+.DS_Store
+Thumbs.db

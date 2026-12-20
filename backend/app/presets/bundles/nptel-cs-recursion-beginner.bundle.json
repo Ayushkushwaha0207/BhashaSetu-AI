@@ -1,0 +1,231 @@
+{
+  "chapterId": "nptel-cs-recursion-beginner",
+  "title": "NPTEL CS: Recursion & Call Stack",
+  "subject": "CS",
+  "readingLevel": "beginner",
+  "lockedGlossary": [
+    {
+      "term": "recursion",
+      "hindiCue": "पुनरावृत्ति",
+      "page": 1
+    },
+    {
+      "term": "base case",
+      "hindiCue": "आधार शर्त",
+      "page": 1
+    },
+    {
+      "term": "linear recursion",
+      "hindiCue": "रैखिक पुनरावृत्ति",
+      "page": 1
+    },
+    {
+      "term": "recursive case",
+      "hindiCue": "पुनरावर्ती शर्त",
+      "page": 2
+    },
+    {
+      "term": "factorial",
+      "hindiCue": "क्रमगुणित",
+      "page": 2
+    },
+    {
+      "term": "subproblem",
+      "hindiCue": "उप-समस्या",
+      "page": 3
+    },
+    {
+      "term": "mathematical induction",
+      "hindiCue": "गणितीय आगमन",
+      "page": 5
+    },
+    {
+      "term": "inductive case",
+      "hindiCue": "आगमनात्मक शर्त",
+      "page": 5
+    },
+    {
+      "term": "call stack",
+      "hindiCue": "कॉल स्टैक",
+      "page": 8
+    },
+    {
+      "term": "return address",
+      "hindiCue": "वापसी पता",
+      "page": 8
+    },
+    {
+      "term": "execution trace",
+      "hindiCue": "निष्पादन ट्रेस",
+      "page": 9
+    },
+    {
+      "term": "infinite recursion",
+      "hindiCue": "अनंत पुनरावृत्ति",
+      "page": 9
+    },
+    {
+      "term": "linear search",
+      "hindiCue": "रैखिक खोज",
+      "page": 2
+    },
+    {
+      "term": "time complexity",
+      "hindiCue": "समय जटिलता",
+      "page": 2
+    },
+    {
+      "term": "syntax coloring",
+      "hindiCue": "सिंटैक्स रंगीकरण",
+      "page": 6
+    }
+  ],
+  "summaryBlocks": [
+    {
+      "heading": "रैखिक पुनरावृत्ति (Linear Recursion) का परिचय",
+      "codeMixedBody": "रेलवे स्टेशन की टिकट खिड़की की लाइन की तरह, जब एक function खुद को call करता है, तो वह एक छोटा काम छोड़ता है। यह linear recursion है। जब कोई function एक बार खुद को call करता है, तो वह linear recursion कहलाता है।",
+      "sourceCitation": {
+        "section": "Analysis",
+        "page": 1
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "फैक्टोरियल (factorial) और बेस केस (base case)",
+      "codeMixedBody": "स्टील के टिफिन बॉक्स को एक के ऊपर एक रखने जैसा, हर बॉक्स छोटा होता है। factorial में $n! = n \\times (n-1)!$ होता है। base case वह है जहाँ $0! = 1$ होता है।",
+      "sourceCitation": {
+        "section": "Analysis and Description",
+        "page": 2
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "ऐरे (Array) में खोज के लिए recursion",
+      "codeMixedBody": "गाँव के पानी के टैंक की तरह, जहाँ से पानी कम होता है। search function में base case तब है जब $n == 0$ हो। recursive case में हम $a+1$ और $n-1$ के साथ search को call करते हैं।",
+      "sourceCitation": {
+        "section": "Conclusion",
+        "page": 4
+      },
+      "lowConfidence": false
+    }
+  ],
+  "workedExamples": [
+    {
+      "problem": "एक ऐरे में key 3 खोजने के लिए search(a, 5, 3) का execution trace लिखें।",
+      "steps": [
+        "सबसे पहले search(a, 5, 3) call होता है। यहाँ $a[0] = 31$ है जो key 3 नहीं है।",
+        "फिर search(a+1, 4, 3) call होता है। यहाँ $a[0] = 4$ है।",
+        "फिर search(a+2, 3, 3) call होता है। यहाँ $a[0] = 10$ है।",
+        "फिर search(a+3, 2, 3) call होता है। यहाँ $a[0] = 35$ है।",
+        "फिर search(a+4, 1, 3) call होता है। यहाँ $a[0] = 59$ है।",
+        "अंत में search(a+5, 0, 3) call होता है। base case $n == 0$ पूरा होता है, इसलिए $-1$ return होता है।"
+      ],
+      "finalAnswer": "अंत में function $-1$ return करता है क्योंकि key नहीं मिली।",
+      "sourceCitation": {
+        "section": "Analysis and Description",
+        "page": 7
+      }
+    },
+    {
+      "problem": "search function का C code लिखें।",
+      "steps": [
+        "function signature लिखें: int search(int a[], int n, int key)।",
+        "base case लिखें: if (n == 0) return -1।",
+        "key चेक करें: if (a[0] == key) return 1।",
+        "recursive case लिखें: else return search(a+1, n-1, key)।"
+      ],
+      "finalAnswer": "कोड सही ढंग से base case और recursive case को handle करता है।",
+      "sourceCitation": {
+        "section": "Detailed Description",
+        "page": 6
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "recursion में base case का क्या अर्थ है?",
+      "bloomLevel": "Remember",
+      "options": [
+        "जब function खुद को call करता है",
+        "जब function रुकता है और value return करता है",
+        "जब array का size बढ़ता है",
+        "जब key मिल जाती है"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "base case वह स्थिति है जहाँ function खुद को call नहीं करता और सीधे value return करता है। यह infinite recursion को रोकता है।"
+    },
+    {
+      "question": "linear recursion में function खुद को कितनी बार call करता है?",
+      "bloomLevel": "Understand",
+      "options": [
+        "शून्य बार",
+        "एक बार",
+        "दो बार",
+        "जितनी बार array में elements हों"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "linear recursion में function हर step में एक बार खुद को call करता है।"
+    },
+    {
+      "question": "search(a+1, n-1, key) में subproblem क्या है?",
+      "bloomLevel": "Apply",
+      "options": [
+        "एक बड़ा ऐरे",
+        "एक छोटा ऐरे",
+        "वही ऐरे",
+        "खाली ऐरे"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "यह call एक छोटे subproblem को दर्शाता है जहाँ array का size कम हो गया है।"
+    },
+    {
+      "question": "अगर base case नहीं लिखा तो क्या होगा?",
+      "bloomLevel": "Apply",
+      "options": [
+        "program तुरंत बंद हो जाएगा",
+        "infinite recursion हो जाएगा",
+        "key हमेशा मिल जाएगी",
+        "time complexity कम हो जाएगी"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "base case के बिना function खुद को बार-बार call करेगा, जिसे infinite recursion कहते हैं।"
+    },
+    {
+      "question": "mathematical induction और recursion में क्या संबंध है?",
+      "bloomLevel": "Understand",
+      "options": [
+        "कोई संबंध नहीं है",
+        "दोनों में base case और inductive case होता है",
+        "दोनों में loop का उपयोग होता है",
+        "दोनों C language में लिखे जाते हैं"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "recursion में base case और inductive case mathematical induction की तरह काम करते हैं।"
+    },
+    {
+      "question": "time complexity of linear search क्या है?",
+      "bloomLevel": "Remember",
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "O(n^2)"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "linear search में हर element को एक-एक करके चेक किया जाता है, इसलिए इसकी time complexity O(n) होती है।"
+    }
+  ],
+  "literalComparison": {
+    "englishOriginal": "The recursive image shows a series of nested windows, each containing a smaller version of itself.",
+    "literalHindiBad": "पुनरावर्ती चित्र नेस्टेड खिड़कियों की एक श्रृंखला दिखाता है, प्रत्येक में अपने आप का एक छोटा संस्करण होता है।",
+    "bhashaSetuCodeMixed": "यह slide linear recursion को समझाने के लिए nested खिड़कियों का उपयोग करती है, जहाँ हर खिड़की में खुद का छोटा रूप है।"
+  },
+  "audioMeta": {
+    "codec": "opus",
+    "sampleRate": 16000,
+    "durationSec": 54,
+    "audioUrl": "/api/chapters/nptel-cs-recursion-beginner/audio.opus",
+    "sizeBytes": 483931
+  },
+  "totalBundleBytes": 492386
+}

@@ -1,0 +1,253 @@
+{
+  "chapterId": "ncert-physics-laws-of-motion-beginner",
+  "title": "NCERT Physics: Laws of Motion",
+  "subject": "Physics",
+  "readingLevel": "beginner",
+  "lockedGlossary": [
+    {
+      "term": "inertia",
+      "hindiCue": "जड़त्व",
+      "page": 2
+    },
+    {
+      "term": "uniform linear motion",
+      "hindiCue": "समान रेखीय गति",
+      "page": 4
+    },
+    {
+      "term": "net external force",
+      "hindiCue": "शुद्ध बाह्य बल",
+      "page": 4
+    },
+    {
+      "term": "normal force",
+      "hindiCue": "अभिलंब बल",
+      "page": 4
+    },
+    {
+      "term": "momentum",
+      "hindiCue": "संवेग",
+      "page": 5
+    },
+    {
+      "term": "second law of motion",
+      "hindiCue": "गति का दूसरा नियम",
+      "page": 7
+    },
+    {
+      "term": "impulse",
+      "hindiCue": "आवेग",
+      "page": 7
+    },
+    {
+      "term": "impulsive force",
+      "hindiCue": "आवेगी बल",
+      "page": 7
+    },
+    {
+      "term": "equilibrium",
+      "hindiCue": "संतुलन",
+      "page": 10
+    },
+    {
+      "term": "tension",
+      "hindiCue": "तनाव",
+      "page": 10
+    },
+    {
+      "term": "static friction",
+      "hindiCue": "स्थैतिक घर्षण",
+      "page": 12
+    },
+    {
+      "term": "kinetic friction",
+      "hindiCue": "गतिज घर्षण",
+      "page": 12
+    },
+    {
+      "term": "coefficient of friction",
+      "hindiCue": "घर्षण गुणांक",
+      "page": 13
+    },
+    {
+      "term": "centripetal force",
+      "hindiCue": "केंद्रगामी बल",
+      "page": 15
+    },
+    {
+      "term": "system and environment",
+      "hindiCue": "तंत्र और परिवेश",
+      "page": 16
+    },
+    {
+      "term": "normal reaction",
+      "hindiCue": "अभिलंब प्रतिक्रिया",
+      "page": 17
+    }
+  ],
+  "summaryBlocks": [
+    {
+      "heading": "जड़त्व का नियम",
+      "codeMixedBody": "रोजमर्रा की जिंदगी में, जब कोई ट्रेन अचानक रुकती है, तो हम आगे की ओर गिरते हैं। यह इसलिए होता है क्योंकि हमारे शरीर में inertia होता है। जब ट्रेन रुकती है, तो हमारा शरीर अपनी गति में बने रहना चाहता है। इसी तरह, जब कोई वस्तु अपनी अवस्था में रहती है, तो उसे inertia कहते हैं।",
+      "sourceCitation": {
+        "section": "4.3 THE LAW OF INERTIA",
+        "page": 2
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "न्यूटन का पहला नियम",
+      "codeMixedBody": "एक किताब को मेज पर रखा हुआ सोचें। वह नीचे नहीं गिरती। यहाँ gravity नीचे की ओर खींचती है। मेज ऊपर की ओर normal force लगाती है। इन दोनों का net external force शून्य होता है। इस स्थिति को equilibrium कहते हैं।",
+      "sourceCitation": {
+        "section": "4.4 NEWTON'S FIRST LAW OF MOTION",
+        "page": 4
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "संवेग और दूसरा नियम",
+      "codeMixedBody": "एक क्रिकेट खिलाड़ी गेंद पकड़ते समय अपने हाथ पीछे खींचता है। इससे गेंद रुकने में अधिक समय लगता है। इसलिए, एक बड़ा बल कम समय के लिए काम करता है। इसे impulse कहते हैं। दूसरा law of motion बताता है कि बल संवेग में परिवर्तन लाता है।",
+      "sourceCitation": {
+        "section": "Momentum",
+        "page": 5
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "आवेग और बल",
+      "codeMixedBody": "जब गेंद दीवार से टकराकर वापस आती है, तो बहुत कम समय के लिए एक बड़ा बल लगता है। यह impulsive force है। इसका impulse संवेग में बदलाव के बराबर होता है।",
+      "sourceCitation": {
+        "section": "Impulse",
+        "page": 7
+      },
+      "lowConfidence": false
+    },
+    {
+      "heading": "घर्षण और वृत्तीय गति",
+      "codeMixedBody": "जब कोई ब्लॉक रुका हुआ है, तो static friction उसे हटने से रोकता है। जब वह चल रहा है, तो kinetic friction काम करता है। वृत्तीय गति में, केंद्र की ओर centripetal force की आवश्यकता होती है।",
+      "sourceCitation": {
+        "section": "4.9 COMMON FORCES IN MECHANICS",
+        "page": 11
+      },
+      "lowConfidence": false
+    }
+  ],
+  "workedExamples": [
+    {
+      "problem": "एक गेंद को 0.15 kg द्रव्यमान के साथ 12 m/s की गति से फेंका जाता है। बल्लेबाज उसे उसी गति से वापस मारता है। impulse ज्ञात कीजिए।",
+      "steps": [
+        "प्रारंभिक संवेग की गणना करें: $p_i = 0.15 \\times 12 = 1.8 \\text{ kg m/s}$।",
+        "अंतिम संवेग की गणना करें: $p_f = 0.15 \\times (-12) = -1.8 \\text{ kg m/s}$।",
+        "संवेग में परिवर्तन ज्ञात करें: $\\Delta p = p_f - p_i = -1.8 - 1.8 = -3.6 \\text{ kg m/s}$।",
+        "impulse का मान संवेग परिवर्तन के बराबर होता है।"
+      ],
+      "finalAnswer": "impulse $= 3.6 \\text{ N s}$",
+      "sourceCitation": {
+        "section": "Impulse",
+        "page": 7
+      }
+    },
+    {
+      "problem": "एक ब्लॉक-सिलेंडर प्रणाली का वजन 270 N है। यह 0.1 m/s² की दर से नीचे की ओर त्वरित हो रही है। normal reaction ज्ञात कीजिए।",
+      "steps": [
+        "द्रव्यमान ज्ञात करें: $m = \\frac{270}{9.8} \\approx 27.55 \\text{ kg}$।",
+        "net force ज्ञात करें: $F_{\\text{net}} = m \\times a = 27.55 \\times 0.1 = 2.755 \\text{ N}$।",
+        "समीकरण बनाएं: $W' - R' = F_{\\text{net}}$।",
+        "मान रखें: $270 - R' = 2.755$।",
+        "सामान्य प्रतिक्रिया निकालें: $R' = 270 - 2.755 \\approx 267.245 \\text{ N}$।"
+      ],
+      "finalAnswer": "normal reaction $R' \\approx 267.245 \\text{ N}$",
+      "sourceCitation": {
+        "section": "Bottom Section Analysis",
+        "page": 17
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": "जड़त्व का नियम किसके बारे में बताता है?",
+      "bloomLevel": "Remember",
+      "options": [
+        "बल और त्वरण का संबंध",
+        "वस्तु की अपनी अवस्था में बने रहने की प्रवृत्ति",
+        "संवेग का संरक्षण",
+        "क्रिया और प्रतिक्रिया"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "जड़त्व का नियम यह बताता है कि वस्तु अपनी गति या विश्राम की अवस्था में तब तक बनी रहती है जब तक उस पर कोई बाहरी बल न लगे।"
+    },
+    {
+      "question": "यदि कोई वस्तु uniform linear motion में है, तो उस पर net external force क्या होगा?",
+      "bloomLevel": "Understand",
+      "options": [
+        "शून्य",
+        "अधिकतम",
+        "ऋणात्मक",
+        "द्रव्यमान के समानुपाती"
+      ],
+      "correctIndex": 0,
+      "explanationHindi": "न्यूटन के पहले नियम के अनुसार, यदि वस्तु uniform linear motion में है, तो उस पर net external force शून्य होना चाहिए।"
+    },
+    {
+      "question": "एक पुस्तक मेज पर रखी है। उस पर कौन से बल कार्य कर रहे हैं?",
+      "bloomLevel": "Apply",
+      "options": [
+        "केवल gravity",
+        "weight और normal force",
+        "केवल normal force",
+        "friction और tension"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "पुस्तक पर नीचे की ओर weight और ऊपर की ओर normal force कार्य करता है, जिससे net external force शून्य होता है।"
+    },
+    {
+      "question": "impulse किसके बराबर होता है?",
+      "bloomLevel": "Remember",
+      "options": [
+        "बल और समय का गुणनफल",
+        "द्रव्यमान और वेग का गुणनफल",
+        "त्वरण और समय",
+        "ऊर्जा और कार्य"
+      ],
+      "correctIndex": 0,
+      "explanationHindi": "impulse बल और समय की अवधि का गुणनफल है, जो संवेग में परिवर्तन के बराबर होता है।"
+    },
+    {
+      "question": "स्थिर अवस्था में ब्लॉक पर कौन सा बल कार्य करता है?",
+      "bloomLevel": "Understand",
+      "options": [
+        "kinetic friction",
+        "static friction",
+        "normal reaction",
+        "centripetal force"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "जब ब्लॉक स्थिर होता है, तो static friction उसे गति करने से रोकता है।"
+    },
+    {
+      "question": "वृत्तीय गति के लिए कौन सा बल आवश्यक है?",
+      "bloomLevel": "Apply",
+      "options": [
+        "normal force",
+        "centripetal force",
+        "tension",
+        "weight"
+      ],
+      "correctIndex": 1,
+      "explanationHindi": "वृत्तीय गति में वस्तु को केंद्र की ओर खींचने के लिए centripetal force की आवश्यकता होती है।"
+    }
+  ],
+  "literalComparison": {
+    "englishOriginal": "A seasoned cricketer draws in his hands during a catch, allowing greater time for the ball to stop and hence requires a smaller force.",
+    "literalHindiBad": "एक अनुभवी क्रिकेटर पकड़ते समय अपने हाथ अंदर खींचता है, जिससे गेंद को रुकने के लिए अधिक समय मिलता है और इसलिए एक छोटे बल की आवश्यकता होती है।",
+    "bhashaSetuCodeMixed": "एक अनुभवी क्रिकेटर गेंद पकड़ते समय अपने हाथ पीछे खींचता है। इससे गेंद रुकने में अधिक समय लेती है। इसलिए, एक छोटा impulsive force लगता है।"
+  },
+  "audioMeta": {
+    "codec": "opus",
+    "sampleRate": 16000,
+    "durationSec": 51,
+    "audioUrl": "/api/chapters/ncert-physics-laws-of-motion-beginner/audio.opus",
+    "sizeBytes": 474743
+  },
+  "totalBundleBytes": 485694
+}

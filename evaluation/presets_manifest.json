@@ -1,0 +1,30 @@
+[
+  {
+    "presetId": "nptel-cs-recursion-beginner",
+    "pdfPath": "evaluation/samples/nptel_cs_recursion.pdf",
+    "title": "NPTEL CS: Recursion & Call Stack",
+    "subject": "CS",
+    "readingLevel": "beginner"
+  },
+  {
+    "presetId": "nptel-cs-recursion-intermediate",
+    "pdfPath": "evaluation/samples/nptel_cs_recursion.pdf",
+    "title": "NPTEL CS: Recursion & Call Stack",
+    "subject": "CS",
+    "readingLevel": "intermediate"
+  },
+  {
+    "presetId": "ncert-physics-laws-of-motion-beginner",
+    "pdfPath": "evaluation/samples/ncert_physics_laws_of_motion.pdf",
+    "title": "NCERT Physics: Laws of Motion",
+    "subject": "Physics",
+    "readingLevel": "beginner"
+  },
+  {
+    "presetId": "ncert-physics-laws-of-motion-intermediate",
+    "pdfPath": "evaluation/samples/ncert_physics_laws_of_motion.pdf",
+    "title": "NCERT Physics: Laws of Motion",
+    "subject": "Physics",
+    "readingLevel": "intermediate"
+  }
+]

@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+backend/.venv/
+venv/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+backend/.env
+.env.local
+
+# Local vector stores & databases
+backend/chroma_store/
+*.db
+*.sqlite3
+
+# Frontend / Node artifacts
+node_modules/
+frontend/.next/
+frontend/out/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

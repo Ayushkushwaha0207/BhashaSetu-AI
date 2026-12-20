@@ -1,0 +1,70 @@
+{
+  "budgetBytes": 2097152,
+  "generatedAtUtc": "2026-12-20T12:50:19.391335Z",
+  "presets": [
+    {
+      "chapterId": "nptel-cs-recursion-beginner",
+      "title": "NPTEL CS: Recursion & Call Stack",
+      "subject": "CS",
+      "readingLevel": "beginner",
+      "jsonBytes": 8455,
+      "audioBytes": 483931,
+      "totalBundleBytes": 492386,
+      "budgetBytes": 2097152,
+      "withinBudget": true,
+      "budgetUtilizationPct": 23.48,
+      "parserUsed": "sarvam_doc_ai",
+      "chunkCount": 35,
+      "glossaryTermCount": 15,
+      "compiledAtUtc": "2026-12-20T12:49:15.714911Z"
+    },
+    {
+      "chapterId": "nptel-cs-recursion-intermediate",
+      "title": "NPTEL CS: Recursion & Call Stack",
+      "subject": "CS",
+      "readingLevel": "intermediate",
+      "jsonBytes": 10914,
+      "audioBytes": 514752,
+      "totalBundleBytes": 525666,
+      "budgetBytes": 2097152,
+      "withinBudget": true,
+      "budgetUtilizationPct": 25.07,
+      "parserUsed": "sarvam_doc_ai",
+      "chunkCount": 39,
+      "glossaryTermCount": 15,
+      "compiledAtUtc": "2026-12-20T12:49:29.543237Z"
+    },
+    {
+      "chapterId": "ncert-physics-laws-of-motion-beginner",
+      "title": "NCERT Physics: Laws of Motion",
+      "subject": "Physics",
+      "readingLevel": "beginner",
+      "jsonBytes": 10951,
+      "audioBytes": 474743,
+      "totalBundleBytes": 485694,
+      "budgetBytes": 2097152,
+      "withinBudget": true,
+      "budgetUtilizationPct": 23.16,
+      "parserUsed": "sarvam_doc_ai",
+      "chunkCount": 127,
+      "glossaryTermCount": 16,
+      "compiledAtUtc": "2026-12-20T12:49:52.031873Z"
+    },
+    {
+      "chapterId": "ncert-physics-laws-of-motion-intermediate",
+      "title": "NCERT Physics: Laws of Motion",
+      "subject": "Physics",
+      "readingLevel": "intermediate",
+      "jsonBytes": 11108,
+      "audioBytes": 380093,
+      "totalBundleBytes": 391201,
+      "budgetBytes": 2097152,
+      "withinBudget": true,
+      "budgetUtilizationPct": 18.65,
+      "parserUsed": "sarvam_doc_ai",
+      "chunkCount": 122,
+      "glossaryTermCount": 16,
+      "compiledAtUtc": "2026-12-20T12:50:19.390879Z"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: bhashasetu-ai-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: CONFIDENCE_THRESHOLD
+        value: "0.58"
+      - key: MAX_PDF_MB
+        value: "10"
+      - key: MAX_AUDIO_MB
+        value: "5"
+      - key: SARVAM_API_KEY
+        sync: false
+      # Append Developer 2's live Vercel HTTPS origin once deployed (comma-separated)
+      - key: ALLOWED_ORIGINS
+        value: http://localhost:3000
